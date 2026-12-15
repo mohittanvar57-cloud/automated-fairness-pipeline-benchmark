@@ -1,0 +1,13 @@
+Model,Mitigation Stage,Accuracy,F1-Score,DP Difference,EO Difference,Disparate Impact,Runtime (s)
+Logistic Regression,0. Baseline,0.8535,0.6605,0.1677,0.0708,0.3241,2.77
+Logistic Regression,1. Pre-Processing,0.845,0.6289,0.0852,0.1405,0.5877,4.77
+Logistic Regression,2. In-Processing,0.8322,0.5766,0.0039,0.284,0.9755,45.35
+Logistic Regression,3. Post-Processing,0.8292,0.5713,0.0107,0.3286,0.9357,0.53
+Random Forest,0. Baseline,0.8629,0.6618,0.1537,0.0828,0.2924,3.48
+Random Forest,1. Pre-Processing,0.8628,0.6648,0.1509,0.0564,0.3148,7.8
+Random Forest,2. In-Processing,0.8449,0.5918,0.0088,0.28,0.9389,97.21
+Random Forest,3. Post-Processing,0.8426,0.6064,0.007,0.331,0.9576,0.78
+XGBoost,0. Baseline,0.8736,0.7043,0.1683,0.079,0.3114,0.94
+XGBoost,1. Pre-Processing,0.8727,0.7031,0.1708,0.0932,0.3074,1.32
+XGBoost,2. In-Processing,0.8516,0.6249,0.0068,0.2735,0.9572,28.97
+XGBoost,3. Post-Processing,0.8496,0.6274,0.0035,0.3276,0.9791,0.44
