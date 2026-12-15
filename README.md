@@ -2,7 +2,7 @@
 
 **Author:** Mohit Kumar (Independent Researcher)  
 [![Download Full Paper](https://img.shields.io/badge/📄_Download_Full_Paper-PDF-red?style=for-the-badge)](./The_Illusion_of_Blindness_Bias_Mitigation.pdf)
-[![Open In Colab](https://img.shields.io/badge/Open_In_Colab-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/mohittanvar57/automated-fairness-pipeline-benchmark/blob/main/Bias_Mitigation_Benchmark.ipynb)
+[![Open In Colab](https://img.shields.io/badge/Open_In_Colab-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)]([https://colab.research.google.com/github/mohittanvar57/automated-fairness-pipeline-benchmark/blob/main/Bias_Mitigation_Benchmark.ipynb](https://github.com/mohittanvar57-cloud/automated-fairness-pipeline-benchmark/blob/main/Bias_Mitigation_Benchmark.ipynb))
 
 ## Overview
 Many automated hiring and loan-screening pipelines attempt to prevent discrimination by simply deleting sensitive columns like `sex` or `race` before training ("fairness through unawareness"). This repository benchmarks a four-stage automated fairness pipeline across **Logistic Regression**, **Random Forest**, and **XGBoost** on the **UCI Adult Income dataset ($N = 48,842$)** using Python, `scikit-learn`, and `Fairlearn`.
